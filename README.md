@@ -2,7 +2,7 @@
 
 ### 💻 Desenvolvimento de Software | Automação | Tecnologia
 
-Desenvolvedor em formação, interessado em criar soluções tecnológicas por meio da programação, automação de processos e desenvolvimento de aplicações.
+Profissional industrial, interessado em criar soluções tecnológicas por meio da programação e automação de processos.
 
 ---
 
