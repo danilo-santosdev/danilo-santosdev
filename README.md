@@ -46,7 +46,7 @@ Aqui compartilho projetos pessoais, experimentos e aplicações desenvolvidas du
 
 🔹 **Aplicações Desktop:** desenvolvimento de interfaces e ferramentas utilizando Python.
 
-🔹 **Aplicações Web:** projetos com Flask e Streamlit.
+🔹 **Aplicações Web:** projetos com Streamlit.
 
 🔹 **Inteligência Artificial:** experimentos com APIs e integração de modelos de IA.
 
