@@ -10,7 +10,7 @@ Profissional industrial, interessado em criar soluções tecnológicas por meio 
 
 Meu interesse pela tecnologia está na possibilidade de transformar ideias e processos em soluções práticas por meio da programação.
 
-Atualmente, concentro meus estudos e projetos em desenvolvimento de software, com foco em Python, automação, aplicações Desktop e Web, além de bancos de dados.
+Atualmente, concentro meus estudos e projetos em desenvolvimento de software, com foco em Python, automação, aplicações Desktop e Web, além de manipulação de dados.
 
 Gosto de explorar novas ferramentas, desenvolver projetos próprios e ampliar meus conhecimentos em diferentes tecnologias.
 
