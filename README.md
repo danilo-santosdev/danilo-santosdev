@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou Danilo Santos!
 
-### 💻 Desenvolvimento de Software | Automação | Tecnologia
+### 💻 Desenvolvimento de Software | Automação | Dados
 
 Profissional industrial, interessado em criar soluções tecnológicas por meio da programação e automação de processos.
 
